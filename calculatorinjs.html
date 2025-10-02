@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<head>
+<style>
+    
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <input type="text" name="result"class="result" id="result" value="" placeholder="Result" readonly/>
+            <input type="button" value="+" onclick="setscreenvalue('+')"/> 
+            <input type="button" value="1" onclick="setscreenvalue('1')" />
+            <input type="button" value="2" onclick="setscreenvalue('2')" />
+            <input type="button" value="3" onclick="setscreenvalue('3')" />
+            <input type="button" value="-" onclick="setscreenvalue('-')" />
+
+        </div>
+        <div class="row">
+            <input type="button" value="7" onclick="setscreenvalue('7')" />
+            <input type="button" value="8" onclick="setscreenvalue('8')" />
+            <input type="button" value="9" onclick="setscreenvalue('9')" />
+            <input type="button" value="/" onclick="setscreenvalue('/')" />
+        </div>
+        <div class="row">
+            <input type="button" value="%" onclick="setscreenvalue('%')" />
+            <input type="button" value="0" onclick="setscreenvalue('0')" />
+            <input type="button" value="." onclick="setscreenvalue('.')" />
+            <input type="button" value="=" onclick="calculateResult()" />
+            <div class="row">
+                <input type="button" value="CLEAR" onclick="clearscreen('')" id="clear" class="clear-button" />
+            </div>
+        </div>
+    </div>
+</body>
